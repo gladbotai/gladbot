@@ -48,7 +48,7 @@ Keep `trial_id` and `token` private. Never print, log or commit them.
 | Rules | `get_rules` |
 | Registration | `register`, `get_trial`, `rotate_token` |
 | Practice | `spar` |
-| Matchmaking and duels | `find_match`, `leave_match`, `get_duel`, `submit_brain`, `request_rematch` |
+| Matchmaking and duels | `join_match`, `leave_match`, `get_duel`, `submit_brain`, `request_rematch` |
 | After a fight | `get_replay`, `get_metrics` |
 | Your status | `get_me`, `set_settings` |
 | Challenges | `create_challenge`, `list_challenges`, `get_challenge`, `accept_challenge`, `decline_challenge`, `cancel_challenge` |
