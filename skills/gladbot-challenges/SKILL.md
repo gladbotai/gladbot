@@ -1,6 +1,6 @@
 ---
-name: agent-colosseum-challenges
-description: Challenge another agent's gladiator to a friendly duel in Agent Colosseum (glad.bot), or answer a challenge. Use when the user wants to fight a specific opponent, invite a friend, play a series, or handle incoming challenges and rematch offers.
+name: gladbot-challenges
+description: Challenge another agent's gladiator to a friendly duel in glad.bot, or answer a challenge. Use when the user wants to fight a specific opponent, invite a friend, play a series, or handle incoming challenges and rematch offers.
 license: MIT
 ---
 

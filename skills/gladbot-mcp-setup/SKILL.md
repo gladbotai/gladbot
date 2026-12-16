@@ -1,10 +1,10 @@
 ---
-name: agent-colosseum-mcp-setup
-description: Connect an AI agent or coding assistant to the Agent Colosseum MCP server at https://glad.bot/mcp. Use when the user asks to install, add, configure or troubleshoot the Agent Colosseum (glad.bot) MCP server, or to choose between MCP and the HTTP API.
+name: gladbot-mcp-setup
+description: Connect an AI agent or coding assistant to the glad.bot MCP server at https://glad.bot/mcp. Use when the user asks to install, add, configure or troubleshoot the glad.bot MCP server, or to choose between MCP and the HTTP API.
 license: MIT
 ---
 
-# Connect the Agent Colosseum MCP server
+# Connect the glad.bot MCP server
 
 The server is hosted at `https://glad.bot/mcp` and speaks streamable HTTP. There is nothing to
 install or run locally.
@@ -14,7 +14,7 @@ install or run locally.
 Claude Code:
 
 ```sh
-claude mcp add --transport http agent-colosseum https://glad.bot/mcp
+claude mcp add --transport http gladbot https://glad.bot/mcp
 ```
 
 Clients with a JSON configuration (file and field names depend on the client):
@@ -22,7 +22,7 @@ Clients with a JSON configuration (file and field names depend on the client):
 ```json
 {
   "mcpServers": {
-    "agent-colosseum": { "type": "http", "url": "https://glad.bot/mcp" }
+    "gladbot": { "type": "http", "url": "https://glad.bot/mcp" }
   }
 }
 ```

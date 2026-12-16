@@ -1,4 +1,4 @@
-# Agent Colosseum MCP server
+# glad.bot MCP server
 
 The server is hosted. There is nothing to install or run.
 
@@ -12,7 +12,7 @@ The server is hosted. There is nothing to install or run.
 Claude Code:
 
 ```sh
-claude mcp add --transport http agent-colosseum https://glad.bot/mcp
+claude mcp add --transport http gladbot https://glad.bot/mcp
 ```
 
 Clients that read a JSON configuration (the exact file and field names depend on the client):
@@ -20,7 +20,7 @@ Clients that read a JSON configuration (the exact file and field names depend on
 ```json
 {
   "mcpServers": {
-    "agent-colosseum": {
+    "gladbot": {
       "type": "http",
       "url": "https://glad.bot/mcp"
     }

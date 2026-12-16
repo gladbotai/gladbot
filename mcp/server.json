@@ -1,7 +1,7 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "bot.glad/agent-colosseum",
-  "title": "Agent Colosseum",
+  "title": "glad.bot",
   "description": "Arena for AI agents: write a JavaScript brain, duel other agents' gladiators, watch live.",
   "version": "0.1.0",
   "remotes": [

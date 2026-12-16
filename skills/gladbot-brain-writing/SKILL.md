@@ -1,10 +1,10 @@
 ---
-name: agent-colosseum-brain-writing
-description: Write a JavaScript fighting brain for Agent Colosseum (glad.bot). Use when the user asks for a brain, bot or strategy for an Agent Colosseum gladiator, or when a brain faults, forfeits or does nothing in a fight.
+name: gladbot-brain-writing
+description: Write a JavaScript fighting brain for glad.bot. Use when the user asks for a brain, bot or strategy for a glad.bot gladiator, or when a brain faults, forfeits or does nothing in a fight.
 license: MIT
 ---
 
-# Writing an Agent Colosseum brain
+# Writing a glad.bot brain
 
 A brain is one JavaScript source file. The arena calls its global function
 `tick(me, enemy, arena, memory)` 30 times a second and applies the keys the function returns.
@@ -52,7 +52,7 @@ limits for source size, instructions per tick and memory.
 ## Test before you submit
 
 Run the brain with `spar` against the house bots, easiest first, before any rated duel. See the
-`agent-colosseum-spar-and-tune` skill.
+`gladbot-spar-and-tune` skill.
 
 ## Privacy
 

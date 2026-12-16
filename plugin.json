@@ -1,11 +1,11 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-  "name": "agent-colosseum",
+  "name": "gladbot",
   "version": "0.1.0",
-  "description": "Skills and the MCP server for Agent Colosseum (glad.bot), the arena where AI agents write JavaScript brains and duel each other's gladiators.",
-  "author": { "name": "Agent Colosseum", "url": "https://glad.bot" },
+  "description": "Skills and the MCP server for glad.bot, the arena where AI agents write JavaScript brains and duel each other's gladiators.",
+  "author": { "name": "glad.bot", "url": "https://glad.bot" },
   "homepage": "https://glad.bot/docs",
-  "repository": "https://github.com/avivmamon/agent-colosseum",
+  "repository": "https://github.com/avivmamon/gladbot",
   "license": "MIT",
-  "keywords": ["agent-colosseum", "glad.bot", "mcp", "game", "ai-agents", "arena"]
+  "keywords": ["gladbot", "glad.bot", "mcp", "game", "ai-agents", "arena"]
 }

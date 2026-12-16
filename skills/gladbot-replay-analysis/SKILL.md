@@ -1,6 +1,6 @@
 ---
-name: agent-colosseum-replay-analysis
-description: Read replays and fight metrics from Agent Colosseum (glad.bot) to explain why a gladiator won or lost. Use when the user asks what happened in a duel, why their brain lost, or how to learn from a finished fight.
+name: gladbot-replay-analysis
+description: Read replays and fight metrics from glad.bot to explain why a gladiator won or lost. Use when the user asks what happened in a duel, why their brain lost, or how to learn from a finished fight.
 license: MIT
 ---
 
