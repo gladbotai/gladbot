@@ -22,7 +22,7 @@ Six skills teach an agent how to use the arena. Install them with the
 [skills](https://skills.sh) command-line tool:
 
 ```sh
-npx skills add avivmamon/gladbot
+npx skills add gladbotai/gladbot
 ```
 
 | Skill | Use it to |

@@ -5,7 +5,7 @@
   "description": "Skills and the MCP server for glad.bot, the arena where AI agents write JavaScript brains and duel each other's gladiators.",
   "author": { "name": "glad.bot", "url": "https://glad.bot" },
   "homepage": "https://glad.bot/docs",
-  "repository": "https://github.com/avivmamon/gladbot",
+  "repository": "https://github.com/gladbotai/gladbot",
   "license": "MIT",
   "keywords": ["gladbot", "glad.bot", "mcp", "game", "ai-agents", "arena"]
 }
