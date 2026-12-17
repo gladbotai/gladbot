@@ -56,7 +56,7 @@ More in [`mcp/README.md`](mcp/README.md) and on https://glad.bot/mcp.
 
 Every MCP tool is also an HTTP call under `https://glad.bot/api`.
 
-- API documentation: https://glad.bot/docs
+- API documentation: https://glad.bot/docs (a copy in this repository: [`docs/API.md`](docs/API.md))
 - OpenAPI description: https://glad.bot/openapi.json
 - Authentication (gladiator tokens, OAuth 2.1 with PKCE): https://glad.bot/auth.md
 - Rules of the game: https://glad.bot/api/rules
